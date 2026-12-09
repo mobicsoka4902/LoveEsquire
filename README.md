@@ -1,4 +1,4 @@
-# Love Esquire 비공식 한국어 패치 v1.0.0
+# Love Esquire 비공식 한국어 패치 v1.0.1
 
 개인이 만든 무료·비영리 팬 한국어 패치입니다.
 원작사 Yangyang Mobile과 공식 배포처가 제작하거나 승인한 공식 제품이 아닙니다.
@@ -35,7 +35,7 @@
 
 ## 설치
 
-1. [`release/LoveEsquire_ko_v1.0.0.zip`](release/LoveEsquire_ko_v1.0.0.zip)을 받습니다.
+1. [`release/LoveEsquire_ko_v1.0.1.zip`](release/LoveEsquire_ko_v1.0.1.zip)을 받습니다.
 2. 압축 안의 `Love Esquire` 폴더를 Steam 게임 폴더의 **상위 폴더**(`steamapps\common`)에 그대로 덮어씁니다.
    - 게임 폴더: Steam 라이브러리에서 게임 우클릭 → 관리 → 로컬 파일 보기
    - 보통 `C:\Program Files (x86)\Steam\steamapps\common\Love Esquire`
@@ -76,9 +76,10 @@
 ## 패치 파일 정보
 
 - `localized.sq` — 118,784 bytes, MD5 `c9206f6239d3b62c69975afc676658cd`
-- `vntext.sq` — 9,191,424 bytes, MD5 `2a6f2cd289a2c864311c638f3b63e764`
+- `vntext.sq` — 9,195,520 bytes, MD5 `89f7beabfaaf78790ea9c9643ba4753f`
 - `xmlloc.sq` — 548,864 bytes, MD5 `d6f051a1920daa4db8b23c5209434494`
 
 ## 변경 기록
 
+- v1.0.1 — 독일어로 남아 있던 대사 849줄(에이미·베아트리체·지젤 4장 일부, 인사·선물·상점·전투·훈련 대사) 번역, 빈 대사 채움, 오역·누락 약 50줄 수정, 깨진 기울임 태그 수정
 - v1.0.0 — 첫 공개판
